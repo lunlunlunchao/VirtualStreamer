@@ -1,0 +1,19 @@
+{
+  "default_port": 8888,
+  "filter_keywords": ["广告", "加群", "vx", "微信", "qq", "联系", "私信"],
+  "voice_settings": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "1.0",
+    "volume": "1.0"
+  },
+  "stream_settings": {
+    "bitrate": "128k",
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  "live_platforms": {
+    "bilibili": {
+      "websocket_url": "ws://broadcastlv.chat.bilibili.com:2244/sub"
+    }
+  }
+}
